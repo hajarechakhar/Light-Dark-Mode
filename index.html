@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light/Dark Mode</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.2/css/all.min.css"/>
+</head>
+<body>
+    <div class="header">
+        <div class="content">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+        </div>
+        <div class="switch">
+            <span id="mode">
+            <span class="text">Dark Mode</span>
+            <i class="fas fa-moon"></i>
+            </span>
+            <label class="switch-box" for="checkbox">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round"></div>
+            </label>
+        </div>
+    </div>
+
+        <section id="home">
+            <div class="title">
+                <h1>Custom Title Here</h1>
+                <h2>Welcome to your website!</h2>
+            </div>
+        </section>
+    
+        <section id="about">
+            <h1>Undraw Illustration</h1>
+            <div class="about-container">
+                <div class="about">
+                    <h2>Web Innovation</h2>
+                    <img src="images/innovation_dark.svg" id="img1" class="svg-image">
+                </div>
+                <div class="about">
+                    <h2>Problem Solving</h2>
+                    <img src="images/solving_dark.svg" id="img2" class="svg-image">
+                </div>
+                <div class="about">
+                    <h2>High Concept</h2>
+                    <img src="images/concept_dark.svg" id="img3" class="svg-image">
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="projects">
+            <h1>Buttons</h1>
+            <div class="btn-container">
+                <button class="primary">Primary</button>
+                <button class="secondary">Secondary</button>
+                <button class="primary" disabled>Disabled</button>
+                <button class="outline">Outline</button>
+                <button class="alt">Alt Outline</button>
+                <button class="dis" disabled>Disabled</button>
+            </div>
+            <div class="text">
+                <p>Lorem ipsum dolor amet consectetur adipisicing elit. Voluptatibus magnam sit alias eos ducimus expedita quam, corporis, blanditiis vel facilis, animi adipisci? Nemo enim quisquam maiores minima, qui omnis. Accusamus! Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem magnam accusamus qui, ab voluptates reprehenderit rerum quo mollitia libero asperiores doloremque dolores, nihil repellat doloribus perspiciatis magni dolore dolorum ipsam!</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="icons">
+                <i class = "fab fa-github"></i>
+                <i class = "fab fa-codepen"></i>
+                <i class = "fab fa-linkedin-in"></i>
+                <i class = "fab fa-medium"></i>
+                <i class = "fab fa-instagram"></i>
+                <i class = "fab fa-youtube"></i>
+            </div>
+        </section>
+    <script src="script.js"></script>
+</body>
+</html>
